@@ -21,3 +21,8 @@ All AWS resources were cleanly destroyed using `terraform destroy` after verific
 ![K3s Node Ready](nodes-ready.png)
 ![Flask Pod Running](pod-running.png)
 ![Browser Output](browser-output.png)
+
+## Output Screenshots
+![Screenshot 1](Screenshot%202026-12-30%20102648.png)
+![Screenshot 2](Screenshot%202026-12-30%20102811.png)
+![Screenshot 3](Screenshot%202026-12-30%20104653.png)
