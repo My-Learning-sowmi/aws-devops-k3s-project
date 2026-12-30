@@ -17,12 +17,4 @@ Terraform (IaC) → AWS EC2 (`t3.micro`, Ubuntu 24.04, `ap-south-1`) → 2 GB Sw
 ## Cleanup
 All AWS resources were cleanly destroyed using `terraform destroy` after verification to avoid ongoing charges.
 
-## Output Screenshots
-![K3s Node Ready](nodes-ready.png)
-![Flask Pod Running](pod-running.png)
-![Browser Output](browser-output.png)
 
-## Output Screenshots
-![Screenshot 1](Screenshot%202026-12-30%20102648.png)
-![Screenshot 2](Screenshot%202026-12-30%20102811.png)
-![Screenshot 3](Screenshot%202026-12-30%20104653.png)
